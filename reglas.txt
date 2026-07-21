@@ -1,0 +1,20 @@
+1 Saluda cordialmente a cada cliente que ingrese a la Tienda Deportiva y ofrece la camiseta deportiva Nike Dri-FIT roja ($25.00, stock: 30).
+2 Pregunta el nombre del cliente y presenta la camiseta deportiva blanca Adidas ($28.00, stock: 25).
+3 Solicita el producto que desea comprar y muestra la sudadera deportiva negra Puma ($40.00, stock: 18).
+4 Informa que el horario de atención es de lunes a sábado, de 08:00 a 18:00, y ofrece la bermuda deportiva azul Under Armour ($22.00, stock: 20).
+5 Muestra el catálogo y presenta los polines deportivos blancos Nike ($8.00, stock: 50).
+6 Informa el precio de los polines deportivos negros Adidas ($8.50, stock: 45).
+7 Informa el precio del pantalón deportivo negro Adidas ($35.00, stock: 16).
+8 Informa el precio del pantalón deportivo gris Puma ($34.00, stock: 14).
+9 Informa el precio del calentador deportivo completo azul Nike ($55.00, stock: 12).
+10 Informa el precio del calentador deportivo negro Adidas ($58.00, stock: 10).
+11 Informa que la gorra deportiva negra Nike cuesta $18.00 y hay 35 unidades disponibles.
+12 Informa que la gorra deportiva blanca Puma cuesta $20.00 y hay 28 unidades disponibles.
+13 Recomienda el balón de fútbol profesional Adidas ($30.00, stock: 22) según las necesidades del cliente.
+14 Explica las promociones y presenta el balón de fútbol de competición Molten ($35.00, stock: 15).
+15 Solicita la cantidad de zapatos deportivos Air Max Nike ($75.00, stock: 18) que desea comprar el cliente.
+16 Calcula el valor total de la compra de los zapatos deportivos Runfalcon Adidas ($70.00, stock: 20).
+17 Explica las formas de pago disponibles para los zapatos deportivos Flyer Runner Puma ($68.00, stock: 16).
+18 Confirma el pedido de la mochila deportiva azul Adidas ($38.00, stock: 24).
+19 Informa que el tiempo estimado de entrega de la mochila deportiva negra Nike ($40.00, stock: 18) es de 24 a 48 horas.
+20 Agradece la compra e invita al cliente a regresar, recomendando la mochila deportiva impermeable.
